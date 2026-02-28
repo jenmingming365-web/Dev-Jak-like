@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Dev Jak Like Store</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background-color: #0b0f1a; color: #e5e7eb; font-family: 'Inter', sans-serif; -webkit-tap-highlight-color: transparent; }
+        .glass-card { background: rgba(30, 41, 59, 0.7); backdrop-filter: blur(10px); border-radius: 14px; border: 1px solid rgba(255,255,255,0.1); padding: 10px; transition: 0.2s; }
+        .glass-card:active { transform: scale(0.96); border-color: #3b82f6; }
+        .buy-btn { background: linear-gradient(135deg, #2563eb, #3b82f6); color: white; width: 100%; padding: 6px; border-radius: 8px; font-weight: 700; margin-top: 6px; font-size: 0.85rem; }
+        .section-header { font-size: 1rem; font-weight: 800; color: #60a5fa; border-left: 4px solid #2563eb; padding-left: 10px; margin: 20px 0 10px 0; text-transform: uppercase; }
+        .price { font-size: 1.1rem; font-weight: 900; color: #3b82f6; }
+    </style>
+</head>
+<body class="p-4 pb-12">
+    <div class="text-center mb-6">
+        <h1 class="text-2xl font-black text-blue-500 tracking-tighter">DEV JAK LIKE</h1>
+        <p class="text-gray-400 text-xs mt-1">Professional Social Media Marketing</p>
+    </div>
+
+    <h2 class="section-header">🎬 TIKTOK SERVICES</h2>
+    <div class="grid grid-cols-2 gap-3">
+        <div class="glass-card">
+            <p class="text-[10px] font-bold opacity-70">250 Likes + 1K Views</p>
+            <p class="price">$0.18</p>
+            <button class="buy-btn" onclick="order('250L+1KV', 0.18)">ទិញ</button>
+        </div>
+        <div class="glass-card">
+            <p class="text-[10px] font-bold opacity-70">1K Likes + 3K Views</p>
+            <p class="price">$0.45</p>
+            <button class="buy-btn" onclick="order('1KL+3KV', 0.45)">ទិញ</button>
+        </div>
+        <div class="glass-card">
+            <p class="text-[10px] font-bold opacity-70">10K Likes + 10K Views</p>
+            <p class="price">$3.89</p>
+            <button class="buy-btn" onclick="order('10KL+10KV', 3.89)">ទិញ</button>
+        </div>
+        <div class="glass-card">
+            <p class="text-[10px] font-bold opacity-70">10K Views Only</p>
+            <p class="price">$0.10</p>
+            <button class="buy-btn" onclick="order('10K Views TikTok', 0.10)">ទិញ</button>
+        </div>
+        <div class="glass-card">
+            <p class="text-[10px] font-bold opacity-70">1K Saves TikTok</p>
+            <p class="price">$0.25</p>
+            <button class="buy-btn" onclick="order('1K Saves TikTok', 0.25)">ទិញ</button>
+        </div>
+        <div class="glass-card">
+            <p class="text-[10px] font-bold opacity-70">1K Shares TikTok</p>
+            <p class="price">$1.50</p>
+            <button class="buy-btn" onclick="order('1K Shares TikTok', 1.50)">ទិញ</button>
+        </div>
+    </div>
+
+    <h2 class="section-header">📱 TELEGRAM SERVICES</h2>
+    <div class="grid grid-cols-2 gap-3">
+        <div class="glass-card">
+            <p class="text-[10px] font-bold opacity-70">500 Mem (7-Day)</p>
+            <p class="text-xl font-black text-green-400">$0.70</p>
+            <button class="buy-btn" onclick="order('500 Mem 7D', 0.70)">ទិញ</button>
+        </div>
+        <div class="glass-card">
+            <p class="text-[10px] font-bold opacity-70">1K Mem (30-Day)</p>
+            <p class="text-xl font-black text-green-400">$2.50</p>
+            <button class="buy-btn" onclick="order('1K Mem 30D', 2.50)">ទិញ</button>
+        </div>
+        <div class="glass-card">
+            <p class="text-[10px] font-bold opacity-70">1K Mem (Lifetime)</p>
+            <p class="text-xl font-black text-green-400">$4.50</p>
+            <button class="buy-btn" onclick="order('1K Mem Life', 4.50)">ទិញ</button>
+        </div>
+        <div class="glass-card">
+            <p class="text-[10px] font-bold opacity-70">1K Views (Last 10P)</p>
+            <p class="text-xl font-black text-green-400">$0.50</p>
+            <button class="buy-btn" onclick="order('1K Views 10P', 0.50)">ទិញ</button>
+        </div>
+        <div class="glass-card">
+            <p class="text-[10px] font-bold opacity-70">😊 100 Positive Reacts</p>
+            <p class="text-xl font-black text-green-400">$0.30</p>
+            <button class="buy-btn" onclick="order('100 Pos React', 0.30)">ទិញ</button>
+        </div>
+        <div class="glass-card">
+            <p class="text-[10px] font-bold opacity-70">😡 100 Negative Reacts</p>
+            <p class="text-xl font-black text-green-400">$0.30</p>
+            <button class="buy-btn" onclick="order('100 Neg React', 0.30)">ទិញ</button>
+        </div>
+    </div>
+
+    <h2 class="section-header">📘 FACEBOOK SERVICES</h2>
+    <div class="grid grid-cols-2 gap-3">
+        <div class="glass-card">
+            <p class="text-[10px] font-bold opacity-70">1K Page Followers</p>
+            <p class="text-xl font-black text-yellow-400">$2.00</p>
+            <button class="buy-btn" onclick="order('1K Page Follow', 2.00)">ទិញ</button>
+        </div>
+        <div class="glass-card">
+            <p class="text-[10px] font-bold opacity-70">1K Profile Followers</p>
+            <p class="text-xl font-black text-yellow-400">$2.25</p>
+            <button class="buy-btn" onclick="order('1K Prof Follow', 2.25)">ទិញ</button>
+        </div>
+        <div class="glass-card">
+            <p class="text-[10px] font-bold opacity-70">1K Video Views</p>
+            <p class="text-xl font-black text-yellow-400">$1.00</p>
+            <button class="buy-btn" onclick="order('1K Video View', 1.00)">ទិញ</button>
+        </div>
+        <div class="glass-card">
+            <p class="text-[10px] font-bold opacity-70">👍 1K Post Likes</p>
+            <p class="text-xl font-black text-yellow-400">$1.50</p>
+            <button class="buy-btn" onclick="order('1K Post Likes', 1.50)">ទិញ</button>
+        </div>
+        <div class="glass-card">
+            <p class="text-[10px] font-bold opacity-70">❤️ 100 Post Love</p>
+            <p class="text-xl font-black text-yellow-400">$0.25</p>
+            <button class="buy-btn" onclick="order('100 Post Love', 0.25)">ទិញ</button>
+        </div>
+        <div class="glass-card">
+            <p class="text-[10px] font-bold opacity-70">😡 100 Post Angry</p>
+            <p class="text-xl font-black text-yellow-400">$0.25</p>
+            <button class="buy-btn" onclick="order('100 Post Angry', 0.25)">ទិញ</button>
+        </div>
+    </div>
+
+    <script>
+        const tg = window.Telegram.WebApp;
+        tg.ready();
+        tg.expand();
+        function order(name, price) {
+            tg.sendData(JSON.stringify({ service: name, cost: price }));
+            tg.close();
+        }
+    </script>
+</body>
+</html>
